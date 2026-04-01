@@ -1,0 +1,8 @@
+# Abaikan dataset (SEMUA isi)
+dataset/
+
+# Optional tambahan
+__pycache__/
+.env
+venv/
+runs/
