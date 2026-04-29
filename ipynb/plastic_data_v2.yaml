@@ -1,0 +1,12 @@
+
+path: c:\FILE_FARHAN\Kuliah\SEMESTER 6\Visual Komputer Cerdas\project\viscom1\ipynb\dataset\v2\final_dataset
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: plastic_bottle
+  1: plastic_bag
+  2: plastic_wrapper
+  3: plastic_cup
+  4: plastic_bottle_cap

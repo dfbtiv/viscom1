@@ -1,0 +1,14 @@
+
+path: c:\FILE_FARHAN\Kuliah\SEMESTER 6\Visual Komputer Cerdas\project\viscom1\ipynb\dataset\v3\final_dataset
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: botol_plastik
+  1: kantong_kresek
+  2: bungkus_kemasan
+  3: gelas_plastik
+  4: tutup_botol
+  5: sedotan_plastik
+  6: styrofoam
